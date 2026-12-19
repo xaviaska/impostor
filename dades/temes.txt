@@ -1,41 +1,141 @@
-# Un tema per línia. Les línies que comencen per # s'ignoren.
-Platja
-Hospital
-Aeroport
-Supermercat
-Escola
-Cinema
-Restaurant
-Biblioteca
-Gimnàs
-Zoo
-Museu
-Discoteca
-Estació de tren
-Camp de futbol
-Piscina
-Hotel
-Càmping
-Castell
-Vaixell pirata
-Estació espacial
-Granja
-Circ
-Perruqueria
-Comissaria
-Casament
-Festa d'aniversari
-Concert
-Falles
-Muntanya
-Bosc
-Desert
-Selva
-Pizza
-Paella
-Gelat
-Guitarra
-Bicicleta
-Paraigua
-Telèfon mòbil
-Dinosaure
+# Format: Tema — Pista   (una parella per línia)
+# La pista és opcional. Les línies que comencen per # s'ignoren.
+Pizza — Rodona.
+Hamburguesa — De dues plantes.
+Sushi — Peix amb estudis.
+Macarrons — Coses amb forat.
+Paella — Diumenge.
+Kebab — Rotació.
+Tacos — Es desmunta.
+Croissant — Lluna.
+Gelat — Estiu.
+Xocolata — Pecat.
+Patates fregides — Sorolloses.
+Hot dog — Gos sense potes.
+Lasanya — Pisos.
+Creps — Paper comestible.
+Donuts — Pneumàtic.
+Truita de patates — Discussió familiar.
+Ramen — Calent.
+Croquetes — Boles misterioses.
+Canelons — Embolicats.
+Dònuts — Forat al mig.
+Espanya — Migdiada.
+França — Torre.
+Itàlia — Bota.
+Alemanya — Cervesa.
+Japó — Tecnologia.
+Estats Units — Hollywood.
+Brasil — Pilota.
+Argentina — Carn.
+Mèxic — Picant.
+Portugal — Veí.
+Grècia — Déus.
+Egipte — Sorra.
+Xina — Molta gent.
+Austràlia — Cap per avall.
+Tailàndia — Somriures.
+Marroc — Te.
+Noruega — Fred.
+Suïssa — Forats.
+Colòmbia — Muntanyes.
+Islàndia — Nom enganyós.
+Titanic — Massa aigua.
+Harry Potter — Ulleres.
+Avatar — Blau.
+Shrek — Verd.
+Toy Story — Habitació.
+Barbie — Rosa.
+Spider-Man — Teranyina.
+El rei lleó — Família.
+Fast & Furious — Pressa.
+Jurassic Park — Mala idea.
+Frozen — Fred.
+Coco — Música.
+Minions — Groc.
+Piratas del Caribe — Rum.
+Jumanji — No juguis.
+Home Alone — Sol.
+Kung Fu Panda — Menjar.
+Ratatouille — Cuina.
+Inside Out — Cap.
+Lleó — Perruqueria.
+Tigre — Ratlles.
+Elefant — Memòria.
+Girafa — Segona planta.
+Cocodril — Somriure.
+Tauró — Vacances perilloses.
+Dofí — Intel·ligent.
+Pingüí — Vestit elegant.
+Serp — Sense cames.
+Llop — Lluna.
+Guineu — Astuta.
+Ós panda — vago
+Goril·la — Gimnàs.
+Cangur — Butxaca.
+Koala — Dormilega.
+Cavall — Carreres.
+Àguila — Mirada.
+Tortuga — Sense pressa.
+Flamenc — Una cama.
+Camaleó — Disfressa
+Platja — Gran sorral.
+Discoteca — Demà mal de cap.
+Institut — Paciència.
+Cinema — Silenci.
+Centre comercial — Cartera buida.
+Gimnàs — Miralls.
+Hospital — Bates.
+Aeroport — Adeu.
+Restaurant — Compte.
+Piscina — Banyador.
+Parc d'atraccions — Crits.
+Hotel — Claus.
+Biblioteca — No cridis.
+Estadi — Multitud.
+Supermercat — Carretó.
+Presó — Vacances obligades.
+Museu — No tocar.
+Zoo — Veïns estranys.
+Muntanya — Cames cansades.
+Parc — Banc.
+Futbol — 90 minuts.
+Bàsquet — Alçada.
+Tennis — Groga.
+Pàdel — Vidre.
+Natació — Banyador.
+Boxa — Guants.
+MMA — Poc amor.
+Atletisme — Córrer.
+Gimnàstica — Flexibilitat.
+Voleibol — Mans.
+Rugbi — Contacte.
+Ciclisme — Rodes.
+Esquí — Blanc.
+Surf — Equilibri.
+Handbol — Pilota.
+Golf — Forat.
+Fórmula 1 — Soroll.
+Skate — Caigudes.
+Beisbol — Gorra.
+Hoquei — Gel.
+Metge — Bata.
+Professor — Paciència infinita.
+Futbolista — Cames.
+Influencer — Mòbil.
+Cantant — Dutxa.
+Actor — Mentider professional.
+Policia — Xiulet.
+Bomber — Aigua.
+Advocat — Parlar molt.
+Cuiner — Davantal.
+Pilot — Núvols.
+Mecànic — Greix.
+Perruquer — Puntes.
+Model — Passarel·la.
+Youtuber — Subscripcions.
+Streamer — Directe.
+Periodista — Preguntes.
+Arquitecte — Regles.
+Veterinari — Lladrucs.
+Empresari — Reunions.
