@@ -11,6 +11,13 @@ if "t" in st.query_params:
     mostra(st.query_params["t"])
     st.stop()
 
+# Si porta ?o=..., és l'organitzador tornant al panell del seu sorteig.
+if "o" in st.query_params:
+    from vista_organitzador import mostra_des_d_enllac
+
+    mostra_des_d_enllac(st.query_params["o"])
+    st.stop()
+
 pagines = [
     st.Page("pagines/impostor.py", title="Impostor", icon="🕵️", default=True),
     st.Page("pagines/amic_invisible.py", title="Amic invisible", icon="🎁"),

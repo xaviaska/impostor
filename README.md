@@ -10,7 +10,9 @@ jocs/
 ├── app.py                  # entrada; si l'URL porta ?t=... mostra la vista del participant
 ├── comu.py                 # UI compartida: entrada de noms + flux de revelació
 ├── sorteig.py              # lògica pura de sorteig
-├── enllacos.py             # xifrat dels enllaços + comptador d'obertures (SQLite)
+├── enllacos.py             # xifrat dels enllaços i dels PINs
+├── magatzem.py             # base de dades (Neon o SQLite local)
+├── vista_organitzador.py   # panell de l'organitzador
 ├── config.py               # lectura de secrets
 ├── vista_participant.py    # el que veu qui obre un enllaç
 ├── pagines/
@@ -26,12 +28,14 @@ jocs/
 ## Com funcionen els enllaços
 
 1. En fer el sorteig, cada resultat ("Anna regala a Pere") es xifra amb una clau
-   secreta que només té el servidor, i el text xifrat va dins l'enllaç (`?t=...`).
-2. L'organitzador veu una llista amb un botó de WhatsApp per persona, però mai els resultats.
-3. En obrir l'enllaç, l'app el desxifra i mostra només aquell resultat.
-4. Un comptador (SQLite) registra les obertures. Si algú obre un enllaç abans
-   que el destinatari, el destinatari veurà un avís. Si el comptador es perd,
-   els enllaços continuen funcionant.
+   secreta que només té el servidor, i va dins l'enllaç del participant (`?t=...`).
+2. La primera vegada que s'obre un enllaç, cal triar un **PIN de 4 xifres**.
+   Les vegades següents, sense el PIN no es veu el resultat.
+3. L'organitzador rep un **enllaç d'organitzador** (`?o=...`) per tornar al panell:
+   veure qui ja ha obert el seu enllaç, reenviar-los, i **consultar o esborrar** un PIN oblidat.
+4. Els PINs i els enllaços es guarden en una base de dades (Neon, PostgreSQL).
+   Qui regala a qui **no** es guarda enlloc: només és dins de cada enllaç.
+   Sense `url_bd`, es fa servir un fitxer local `dades/sorteigs.sqlite` (per a proves).
 
 ---
 
@@ -69,6 +73,7 @@ i només funcionen dins la mateixa WiFi.
    ```toml
    clau_enllacos = "LA-TEUA-CLAU"
    url_base = "https://NOM-DE-LA-TEUA-APP.streamlit.app"
+   url_bd = "postgresql://...neon.tech/...?sslmode=require"
    ```
    (L'adreça exacta la veuràs en crear l'app; la pots canviar després a Settings → Secrets.)
 4. **Deploy**.
@@ -76,8 +81,7 @@ i només funcionen dins la mateixa WiFi.
 Limitacions:
 - L'app "s'adorm" si no s'usa durant un temps; la primera persona que l'obri haurà
   d'esperar uns segons (o clicar un botó per despertar-la).
-- Els fitxers no són permanents: en reiniciar o redesplegar, **el comptador d'obertures
-  es reinicia**. Els enllaços continuen funcionant igualment.
+- Els fitxers no són permanents: per això els PINs es guarden a Neon (`url_bd`).
 
 ---
 

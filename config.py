@@ -4,7 +4,7 @@ from pathlib import Path
 
 import streamlit as st
 
-from enllacos import Comptador
+from magatzem import Magatzem
 
 ARREL = Path(__file__).resolve().parent
 
@@ -30,6 +30,11 @@ def url_base() -> str:
     return f"{'http' if local else 'https'}://{host}"
 
 
+def bd_permanent() -> bool:
+    """True si hi ha una base de dades externa (les dades no es perden)."""
+    return bool(_secret("url_bd"))
+
+
 @st.cache_resource
-def comptador() -> Comptador:
-    return Comptador(_secret("ruta_bd", str(ARREL / "dades" / "obertures.sqlite")))
+def magatzem() -> Magatzem:
+    return Magatzem(_secret("url_bd"), ARREL / "dades" / "sorteigs.sqlite")
